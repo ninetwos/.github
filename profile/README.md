@@ -19,7 +19,7 @@ Building Zuv and the developer tools for secure, observable AI inference.
 | TypeScript SDK | `npm install @ninetwos-/sdk` | [ninetwos-node](https://github.com/ninetwos/ninetwos-node) |
 | CLI | `npm install --global @ninetwos-/cli` | [ninetwos-cli](https://github.com/ninetwos/ninetwos-cli) |
 | MCP server | `npm install --global @ninetwos-/mcp` | [ninetwos-mcp](https://github.com/ninetwos/ninetwos-mcp) |
-| GitHub Action | `ninetwos/ninetwos-action@v0.1.0` | [ninetwos-action](https://github.com/ninetwos/ninetwos-action) |
+| GitHub Action | `ninetwos/ninetwos-action@v0.1.1` | [ninetwos-action](https://github.com/ninetwos/ninetwos-action) |
 | Documentation | [docs.ninetwos.com](https://docs.ninetwos.com) | [ninetwos-docs](https://github.com/ninetwos/ninetwos-docs) |
 
 ## Principles
